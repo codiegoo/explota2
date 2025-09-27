@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://de358tajch3j"]
+
+[ext_resource type="PackedScene" uid="uid://dn0e4vf4eq1w7" path="res://Player.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://da8cfu2sge1t7" path="res://Explosivo.tscn" id="2"]
+
+[node name="World" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1")]
+position = Vector2(84.2007, 96.4413)
+
+[node name="Zombie" parent="." instance=ExtResource("2")]
+position = Vector2(1094.71, 620.526)
+
+[node name="Zombie2" parent="." instance=ExtResource("2")]
+position = Vector2(1191.52, 610.029)
+
+[node name="Zombie3" parent="." instance=ExtResource("2")]
+position = Vector2(1151.86, 675.344)
